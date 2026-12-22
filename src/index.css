@@ -43,6 +43,9 @@
     --social-bg: rgba(47, 48, 58, 0.5);
     --shadow:
       rgba(0, 0, 0, 0.4) 0 10px 15px -3px, rgba(0, 0, 0, 0.25) 0 4px 6px -2px;
+    --primary: #7334B2;
+    --secondary: #D5A16E;
+    --tertiary: #6ED5A1;
   }
 
   #social .button-icon {
