@@ -12,7 +12,7 @@ import { useState } from 'react'
 import heroImg from '../assets/hero.png'
 import reactLogo from '../assets/react.svg'
 import viteLogo from '../assets/vite.svg'
-import PageHeader from "../components/PageHeader";
+import Header from "../components/Header";
 import "./template.css"
 
 ///////////////////////////////////////////////////////////
@@ -23,7 +23,7 @@ export default function Template() {
   return (
     <>
       <section id="head">
-        <PageHeader title= "Template" />
+        <Header title= "Template" />
       </section>
 
       <section id="center">

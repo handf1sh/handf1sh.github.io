@@ -4,14 +4,14 @@
   12/21/2026
   handf1sh.github.io 
   v3.0
-  src/components/PageHeader.tsx
+  src/components/Header.tsx
 */
 ///////////////////////////////////////////////////////////
 
 import { Link, useLocation } from "react-router-dom"
 import { prettify } from "../utils/breadcrumbLabels"
 import favicon from "../assets/favicon-32x32.png"
-import "./pageHeader.css"
+import "./header.css"
 
 ///////////////////////////////////////////////////////////
 
@@ -46,7 +46,7 @@ function Breadcrumbs() {
   )
 }
 
-export default function PageHeader({ title }: { title: string }) {
+export default function Header({ title }: { title: string }) {
   return (
     <header className="page-header">
       <div className="top-row">

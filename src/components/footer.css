@@ -1,0 +1,30 @@
+/*
+  Lukas Hezel
+  12/22/2026
+  handf1sh.github.io 
+  src/components/footer.css
+*/
+
+footer {
+  border-top: 1px solid var(--border);
+  padding: 32px 0 16px 0;
+
+  p {
+    font-size: 14px;
+    color: var(--text);
+    text-align: center;
+    margin: 0;
+
+    @media (max-width: 1024px) {
+      font-size: 12px;
+    }
+    a {
+      color: var(--text);
+      transition: color 0.3s;
+
+      &:hover {
+        color: var(--tertiary);
+      }
+    }
+  }
+}
