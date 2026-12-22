@@ -1,7 +1,6 @@
 ///////////////////////////////////////////////////////////
 /*
   Lukas Hezel
-  12/22/2026
   handf1sh.github.io 
   src/components/Footer.tsx
 */

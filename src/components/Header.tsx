@@ -1,9 +1,7 @@
 ///////////////////////////////////////////////////////////
 /*
   Lukas Hezel
-  12/21/2026
   handf1sh.github.io 
-  v3.0
   src/components/Header.tsx
 */
 ///////////////////////////////////////////////////////////
@@ -53,7 +51,7 @@ export default function Header({ title }: { title: string }) {
         <img src={favicon} width="32" height="32" className="favicon" alt="Favicon" />
         <Breadcrumbs />
       </div>
-      <h1>{title}</h1>
+      <h1 id="page-title">{title}</h1>
     </header>
   )
 }

@@ -1,6 +1,5 @@
 /*
   Lukas Hezel
-  12/21/2026
   handf1sh.github.io 
   src/components/header.css
 */
@@ -11,42 +10,54 @@
   padding: 1rem;
   background-color: var(--primary);
   color: var(--text-h);
+
+  .top-row {
+    display: flex;
+
+    .favicon {
+      margin: 0 0.5rem;
+    }
+
+    .breadcrumbs {
+      display: flex;
+      flex-wrap: wrap;
+      height: 32px;
+      align-items: center;
+      gap: 0.5rem;
+      list-style: none;
+      padding: 0;
+      margin: 0 0 0.5rem;
+      font-size: 0.9rem;
+
+      li + li::before {
+        content: "›";
+        font-weight: bold;
+        margin-right: 0.5rem;
+        color: var(--text-h);
+        font-size: 1.5rem;
+      }
+
+      .link {
+        color: var(--text-h);
+        font-weight: bold;
+        text-decoration: none;
+        transition: color 0.3s;
+
+        &:hover {
+          color: var(--tertiary);
+          text-decoration: underline;
+          transition: underline 0.3s;
+        }
+      }
+    }
+  }
+
+  #page-title {
+    margin: 0 0 1rem 0;
+    font-family: Orbitron, var(--heading);
+    letter-spacing: 2px;
+    font-size: 2.2rem;
+  }
 }
-.link {
-  color: var(--text-h);
-  font-weight: bold;
-  text-decoration: none;
-  transition: color 0.3s;
-}
-.link:hover {
-  color: var(--tertiary);
-  text-decoration: underline;
-  transition: underline 0.3s;
-}
-.breadcrumbs {
-  display: flex;
-  flex-wrap: wrap;
-  height: 32px;
-  align-items: center;
-  gap: 0.5rem;
-  list-style: none;
-  padding: 0;
-  margin: 0 0 0.5rem;
-  font-size: 0.9rem;
-}
-.breadcrumbs li + li::before {
-  content: "›";
-  font-weight: bold;
-  margin-right: 0.5rem;
-  color: var(--text-h);
-  font-size: 1.5rem;
-}
-.top-row {
-  display: flex;
-}
-.favicon {
-  margin: 0 0.5rem;
-}
-h1 {
-  margin: 0 0 1rem 0;
-}
+
+
