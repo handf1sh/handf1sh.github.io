@@ -12,7 +12,7 @@ import PageHeader from "../components/PageHeader";
 import { Link } from "react-router-dom";
 import { FaFacebook, FaGithub, FaDiscord, FaLinkedin, FaBluesky} from "react-icons/fa6";
 import { SiGmail } from "react-icons/si";
-import landingPic from "../assets/carousel/TwoMonth_bg3.jpg";
+import landingPic from "../assets/TwoMonth_bg3.jpg";
 import "./home.css"
 
 ///////////////////////////////////////////////////////////
