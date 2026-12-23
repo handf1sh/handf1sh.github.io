@@ -29,8 +29,9 @@ export default function Projects() {
             the projects I've been working on and other achievements I've made.
             This iteration of it is made using TypeScript with a Vite and React 
             framework. Take a look at their <Link className="page-link" to="/projects/template">Template</Link> to
-            see what I had to start with. You can also see the GitHub page for 
-            this page <a className="ext-link" href="https://github.com/handf1sh/handf1sh.github.io">here</a>.
+            see what I had to start with (though the header and footer are both
+            made by me). You can also see the GitHub page for this 
+            page <a className="ext-link" href="https://github.com/handf1sh/handf1sh.github.io">here</a>.
           </p>
           <br/>
           <p>
@@ -61,11 +62,27 @@ export default function Projects() {
         <div className="projec-info" id="shc-info">
           <p>
             Having done my undergraduate education at the <a className="ext-link" href="https://www.uah.edu/">The University of Alabama in Huntsville</a> (UAH),
-            
+            I spent some time in and out of different projects in the <a className="ext-link" href="https://space.uah.edu/">UAH Space Hardware Club</a> (SHC).
+            Overall, I'd consider my contributions to the actual projects to be 
+            fairly insignificant, but I still value the understading of the systems 
+            I picked up through going to the meetings and working with the other 
+            students. Here are the projects I was a part of:
           </p>
-          <ul>
+          <ul id="shc-projects">
             <li>
+              <h3><a className="ext-link" href="https://space.uah.edu/committees/two-month">Two-Month 2022</a></h3>
+              <p>
+                
+              </p>
+            </li>
+            <li>
+              <h3><a className="ext-link" href="https://space.uah.edu/programs/spaceflight/terminus">TERMINUS (ADRASTEA)</a></h3>
+              <p>
 
+              </p>
+            </li>
+            <li>
+              <h3><a className="ext-link" href="https://space.uah.edu/programs/balloonsat/luma">LUMA</a></h3>
               <p>
 
               </p>

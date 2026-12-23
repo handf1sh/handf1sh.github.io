@@ -14,12 +14,14 @@
     text-align: center;
     padding: 24px 20px;
   }
+
+  #shc-projects {
+    list-style: none;
+  }
 }
 
 .page-link {
   color: var(--text-h);
-  font-weight: bold;
-  text-decoration: none;
   transition: color 0.3s;
 
   &:hover {
@@ -31,7 +33,6 @@
 
 .ext-link {
   color: var(--primary);
-  text-underline-offset: 2px;
   transition: color 0.3s;
 
   &:hover {
