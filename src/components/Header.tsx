@@ -21,7 +21,7 @@ function Breadcrumbs() {
     <nav aria-label ="breadcrumbs">
       <ol className="breadcrumbs">
         <li>
-          <Link className="link" to="/">Home</Link>
+          <Link id="home-link" className="link" to="/">Home</Link>
         </li>
         {segments.map((segment, index) => {
           const to = "/" + segments.slice(0, index + 1).join("/")

@@ -8,8 +8,11 @@
 
 export const labels: Record<string, string> = {
   "home": "Home",
-  prepare: "Prepare",
-  "Home": "moooo",
+  "template": "Template",
+  "blank-page": "Blank Page",
+  "about-me": "About Me",
+  "projects": "Projects",
+  "gaming": "Gaming"
 }
 
 export const prettify = (Label: string) =>

@@ -7,8 +7,10 @@
 ///////////////////////////////////////////////////////////
 
 import { Routes, Route } from "react-router-dom";
-import Home from "./pages/Home";
-import Template from "./pages/Template";
+import Home from "./pages/Home.tsx";
+import Blank from "./pages/Blank.tsx"
+import Projects from "./pages/Projects.tsx"
+import Template from "./pages/Template.tsx";
 
 ///////////////////////////////////////////////////////////
 
@@ -16,7 +18,13 @@ export default function App() {
   return (
     <Routes>
       <Route path="/" element={<Home />} />
-      <Route path="/template" element={<Template />} />
+
+      <Route path="/about-me" element={<Blank />} />
+
+      <Route path="/projects" element={<Projects />} />
+      <Route path="/projects/template" element={<Template />} />
+
+      <Route path="/gaming" element={<Blank />} />
     </Routes>
   );
 }

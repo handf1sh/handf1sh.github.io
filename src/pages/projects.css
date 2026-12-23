@@ -1,0 +1,40 @@
+/*
+  Lukas Hezel
+  handf1sh.github.io 
+  src/pages/projects.css
+*/
+
+.project {
+  text-align: left;
+  padding: 32px;
+  border-top: 1px solid var(--border);
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 20px;
+  }
+}
+
+.page-link {
+  color: var(--text-h);
+  font-weight: bold;
+  text-decoration: none;
+  transition: color 0.3s;
+
+  &:hover {
+    color: var(--tertiary);
+    text-decoration: underline;
+    transition: underline 0.3s;
+  }
+}
+
+.ext-link {
+  color: var(--primary);
+  text-underline-offset: 2px;
+  transition: color 0.3s;
+
+  &:hover {
+    color: var(--secondary);
+  }
+}
