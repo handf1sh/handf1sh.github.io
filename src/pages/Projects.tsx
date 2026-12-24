@@ -12,6 +12,15 @@ import Lightbox from  "../components/Lightbox"
 import { Link } from "react-router-dom";
 import "./projects.css"
 
+import twoMonth1 from "../assets/TwoMonth_1.jpg"
+import twoMonth2 from "../assets/TwoMonth_2.jpg"
+import twoMonth3 from "../assets/TwoMonth_3.jpg"
+import twoMonth4 from "../assets/TwoMonth_4.jpg"
+import twoMonth5 from "../assets/TwoMonth_5.jpg"
+import luma1 from "../assets/LUMA_1.png"
+import luma2 from "../assets/LUMA_2.png"
+import luma3 from "../assets/LUMA_3.jpg"
+
 ///////////////////////////////////////////////////////////
 
 export default function Projects() {
@@ -91,11 +100,11 @@ export default function Projects() {
               </p>
               <br/>
               <ul className="pic-group">
-                <li><Lightbox src="src/assets/TwoMonth_1.jpg" alt="TwoMonth_1"/></li>
-                <li><Lightbox src="src/assets/TwoMonth_2.jpg" alt="TwoMonth_2"/></li>
-                <li><Lightbox src="src/assets/TwoMonth_3.jpg" alt="TwoMonth_3"/></li>
-                <li><Lightbox src="src/assets/TwoMonth_4.jpg" alt="TwoMonth_4"/></li>
-                <li><Lightbox src="src/assets/TwoMonth_5.jpg" alt="TwoMonth_5"/></li>
+                <li><Lightbox src={twoMonth1} alt="TwoMonth_1"/></li>
+                <li><Lightbox src={twoMonth2} alt="TwoMonth_2"/></li>
+                <li><Lightbox src={twoMonth3} alt="TwoMonth_3"/></li>
+                <li><Lightbox src={twoMonth4} alt="TwoMonth_4"/></li>
+                <li><Lightbox src={twoMonth5} alt="TwoMonth_5"/></li>
               </ul>
             </li>
             <li>
@@ -150,9 +159,9 @@ export default function Projects() {
               </p>
               <br/>
               <ul className="pic-group">
-                <li><Lightbox src="src/assets/LUMA_1.png" alt="LUMA_1"/></li>
-                <li><Lightbox src="src/assets/LUMA_2.png" alt="LUMA_2"/></li>
-                <li><Lightbox src="src/assets/LUMA_3.jpg" alt="LUMA_3"/></li>
+                <li><Lightbox src={luma1} alt="LUMA_1"/></li>
+                <li><Lightbox src={luma2} alt="LUMA_2"/></li>
+                <li><Lightbox src={luma3} alt="LUMA_3"/></li>
               </ul>
             </li>
           </ul>

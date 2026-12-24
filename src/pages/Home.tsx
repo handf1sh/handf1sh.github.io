@@ -12,8 +12,9 @@ import Lightbox from "../components/Lightbox"
 import { Link } from "react-router-dom";
 import { FaFacebook, FaGithub, FaDiscord, FaLinkedin, FaBluesky} from "react-icons/fa6";
 import { SiGmail } from "react-icons/si";
-import landingPic from "../assets/TwoMonth_3.jpg";
 import "./home.css"
+
+import landingPic from "../assets/TwoMonth_3.jpg";
 
 ///////////////////////////////////////////////////////////
 
