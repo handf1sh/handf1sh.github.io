@@ -13,11 +13,23 @@
     flex-direction: column;
     text-align: center;
     padding: 24px 20px;
+    
+    #shc-projects {
+      text-align: left;
+    }
   }
 
   #shc-projects {
     list-style: none;
   }
+}
+
+.pic-group {
+  text-align: center;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
 }
 
 .page-link {
@@ -26,8 +38,6 @@
 
   &:hover {
     color: var(--tertiary);
-    text-decoration: underline;
-    transition: underline 0.3s;
   }
 }
 

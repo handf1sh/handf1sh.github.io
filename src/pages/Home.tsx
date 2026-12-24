@@ -8,10 +8,11 @@
 
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+import Lightbox from "../components/Lightbox"
 import { Link } from "react-router-dom";
 import { FaFacebook, FaGithub, FaDiscord, FaLinkedin, FaBluesky} from "react-icons/fa6";
 import { SiGmail } from "react-icons/si";
-import landingPic from "../assets/TwoMonth_bg3.jpg";
+import landingPic from "../assets/TwoMonth_3.jpg";
 import "./home.css"
 
 ///////////////////////////////////////////////////////////
@@ -31,7 +32,7 @@ export default function Home() {
           </svg>
           <h2>Pic of the Day!</h2>
           <div id="landing-pic-container">
-            <img className="landing-pic" src={landingPic} alt="Landing Picture" />
+            <Lightbox src={landingPic} alt="Landing Picture" />
             <p>An image of the atmosphere taken from a ballooning project.</p>
           </div>
         </div>

@@ -39,13 +39,10 @@
       .link {
         color: var(--text-h);
         font-weight: bold;
-        text-decoration: none;
         transition: color 0.3s;
 
         &:hover {
           color: var(--tertiary);
-          text-decoration: underline;
-          transition: underline 0.3s;
         }
       }
     }
