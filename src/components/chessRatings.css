@@ -1,0 +1,27 @@
+/*
+  Lukas Hezel
+  handf1sh.github.io 
+  src/components/chessRatings.css
+*/
+
+#chess-stats {
+  text-align: center;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 0;
+  margin: 16px 32px 0;
+
+  .chess-stat{
+    padding: 12px;
+    border-radius: 6px;
+    border: 2px solid var(--tertiary);
+
+    .rating-img{
+      height: 16px;
+      width: 16px;
+      padding-right: 8px;
+    }
+  }
+}

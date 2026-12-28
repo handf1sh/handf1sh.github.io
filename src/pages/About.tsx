@@ -14,12 +14,6 @@ import portrait from "../assets/portrait.jpg"
 import "./about.css"
 
 ///////////////////////////////////////////////////////////
-/*
-  This is a blank page template for creating new pages
-  Make sure to add the proper routing to src/App.tsx file
-  Also add the page name to the breadcrumbLabels.ts file
-*/
-///////////////////////////////////////////////////////////
 
 export default function About() {
 

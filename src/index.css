@@ -136,3 +136,29 @@ code {
     border-right-color: var(--border);
   }
 }
+
+.page-link {
+  color: var(--text-h);
+  transition: color 0.3s;
+
+  &:hover {
+    color: var(--tertiary);
+  }
+}
+
+.ext-link {
+  color: var(--primary);
+  transition: color 0.3s;
+
+  &:hover {
+    color: var(--secondary);
+  }
+}
+
+.pic-group {
+  text-align: center;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}

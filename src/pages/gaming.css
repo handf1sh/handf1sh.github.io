@@ -1,0 +1,25 @@
+/*
+  Lukas Hezel
+  handf1sh.github.io 
+  src/pages/gaming.css
+*/
+
+.game {
+  text-align: left;
+  padding: 32px;
+  border-top: 1px solid var(--border);
+
+  @media (max-width: 1024px) {
+    flex-direction: column;
+    text-align: center;
+    padding: 24px 20px;
+    #chess-platforms {
+      text-align: left;
+    }
+  }
+
+  #chess-platforms {
+    list-style: none;
+  }
+
+}
