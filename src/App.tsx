@@ -9,6 +9,7 @@
 import { Routes, Route } from "react-router-dom";
 import Home from "./pages/Home.tsx";
 import Blank from "./pages/Blank.tsx"
+import About from "./pages/About.tsx"
 import Projects from "./pages/Projects.tsx"
 import Template from "./pages/Template.tsx";
 
@@ -19,10 +20,10 @@ export default function App() {
     <Routes>
       <Route path="/" element={<Home />} />
 
-      <Route path="/about-me" element={<Blank />} />
+      <Route path="/about-me" element={<About />} />
 
       <Route path="/projects" element={<Projects />} />
-      <Route path="/projects/template" element={<Template />} />
+        <Route path="/projects/template" element={<Template />} />
 
       <Route path="/gaming" element={<Blank />} />
     </Routes>

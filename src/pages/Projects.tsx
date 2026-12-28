@@ -33,7 +33,7 @@ export default function Projects() {
 
       <section id="webpage-section" className="project">
         <h2 id="webpage-title" className="project-id">This Webpage</h2>
-        <div className="projec-info" id="webpage-info">
+        <div className="project-info" id="webpage-info">
           <p>
             This personal webpage is a space for me to express myself through 
             the projects I've been working on and other achievements I've made.
@@ -69,7 +69,7 @@ export default function Projects() {
 
       <section id="shc-section" className="project">
         <h2 id="shc-title" className="project-id">UAH Space Hardware Club</h2>
-        <div className="projec-info" id="shc-info">
+        <div className="project-info" id="shc-info">
           <p>
             Having done my undergraduate education at the <a className="ext-link" target="_blank" href="https://www.uah.edu/">The University of Alabama in Huntsville</a> (UAH),
             I spent some time in and out of different projects in the <a className="ext-link" target="_blank" href="https://space.uah.edu/">UAH Space Hardware Club</a> (SHC).
@@ -165,6 +165,17 @@ export default function Projects() {
               </ul>
             </li>
           </ul>
+        </div>
+      </section>
+
+      <div className="ticks"></div>
+
+      <section id="simwheel-section" className="project">
+        <h2 id="simwheel-title" className="project-id">DIY Sim Wheel (Work in Progress)</h2>
+        <div className="project-info" id="simwheel-info">
+          <p>
+          
+          </p>
         </div>
       </section>
 

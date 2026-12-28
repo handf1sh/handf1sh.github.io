@@ -8,6 +8,7 @@
 
 import Header from "../components/Header";
 import Footer from "../components/Footer";
+//import Lightbox from "../components/Lightbox"
 import { Link } from "react-router-dom";
 import "./blank.css"
 
