@@ -13,38 +13,59 @@
 
   .top-row {
     display: flex;
+    width: 100%;
+    align-items: center;
+    margin: 0 0 0.5rem;
 
     .favicon {
+      flex: 0 0 auto;
       margin: 0 0.5rem;
+    }
+
+    > nav { 
+      flex: 1 1 auto;   
+      min-width: 0;     
+      text-align: left;   
     }
 
     .breadcrumbs {
       display: flex;
+      width:max-content;
       flex-wrap: wrap;
       height: 32px;
       align-items:center;
       gap: 0.5rem;
       list-style: none;
       padding: 0;
-      margin: 0 0 0.5rem;
+      margin: 0;
       font-size: 0.9rem;   
+
+      li {
+        color: white;
+      }
 
       li + li::before {
         content: "›";
         font-weight: bold;
         margin-right: 0.5rem;
-        color: var(--text-h);
+        color: white;
       }
 
       .link {
-        color: var(--text-h);
+        color: white;
         font-weight: bold;
-        transition: color 0.3s;
 
         &:hover {
           color: var(--tertiary);
+          transition: color 0.3s;
         }
       }
+    }
+
+    .theme-toggle {
+      background-color: var(--primary);
+      border: none;
+      color: white;
     }
   }
 
@@ -54,6 +75,7 @@
     letter-spacing: 2px;
     font-size: 2.2rem;
     line-height: 2.3rem;
+    color: white;
   }
 }
 

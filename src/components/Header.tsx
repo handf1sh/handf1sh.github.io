@@ -9,6 +9,7 @@
 import { Link, useLocation } from "react-router-dom"
 import { prettify } from "../utils/breadcrumbLabels"
 import favicon from "../assets/favicon-32x32.png"
+import ThemeToggle from "./Theme"
 import "./header.css"
 
 ///////////////////////////////////////////////////////////
@@ -50,6 +51,7 @@ export default function Header({ title }: { title: string }) {
       <div className="top-row">
         <img src={favicon} width="32" height="32" className="favicon" alt="Favicon" />
         <Breadcrumbs />
+        <ThemeToggle />
       </div>
       <h1 id="page-title">{title}</h1>
     </header>
